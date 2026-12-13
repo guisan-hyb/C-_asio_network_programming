@@ -41,3 +41,6 @@ Release/
 *.user
 *.userosscache
 *.sln.docstates
+
+# 本地优化版备份
+2026_1213多线程文件传输_优化版备份/
